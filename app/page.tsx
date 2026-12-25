@@ -48,6 +48,7 @@ const PORTFOLIO_ITEMS: PortfolioItem[] = [
   { src: "/images/tukosessavalap.jpg", cat: "Földmunka", title: "Tükör és sávalap ásás" },
   { src: "/images/partoldal.jpg", cat: "Földmunka", title: "Partoldal" },
   { src: "/images/partoldal2.jpg", cat: "Földmunka", title: "Partoldal kialakítása" },
+  { src: "/images/medencegodorkiemeles.jpg", cat: "Földmunka", title: "Medencegödör kiemelés" },
 
   // FUVAROZÁS
   { src: "/images/kamion1.jpg", cat: "Fuvarozás", title: "Éjszakai gabona szállítás" },
@@ -60,6 +61,11 @@ const PORTFOLIO_ITEMS: PortfolioItem[] = [
   { src: "/images/kamionkavics.jpg", cat: "Fuvarozás", title: "Fuvarozás" },
   { src: "/images/fuvarozas0.jpg", cat: "Fuvarozás", title: "Fuvarozás" },
   { src: "/images/fuvarozas.jpg", cat: "Fuvarozás", title: "Fuvarozás" },
+  { src: "/images/kontenerlerakas.jpg", cat: "Fuvarozás", title: "Konténer lerakás" },
+  { src: "/images/kontenerszallitas.jpg", cat: "Fuvarozás", title: "Konténer szállítás" },
+  { src: "/images/cukorrepaszallitas.jpg", cat: "Fuvarozás", title: "Cukorrépa szállítás" },
+  { src: "/images/balaszallitas.jpg", cat: "Fuvarozás", title: "Bála szállítás" },
+  
 
 
   // ÚTÉPÍTÉS & TEREPRENDEZÉS
@@ -88,6 +94,7 @@ const PORTFOLIO_ITEMS: PortfolioItem[] = [
   { src: "/images/jokep1.jpg", cat: "Tereprendezés", title: "" },
   { src: "/images/kavicsozas.jpg", cat: "Útépítés", title: "" },
   { src: "/images/kavicsozas1.jpg", cat: "Útépítés", title: "" },
+  { src: "/images/tukorszintezes.jpg", cat: "Tereprendezés", title: "Tükör szintezés" },
 
   // KÖZMŰ
   { src: "/images/arok1.jpg", cat: "Közmű", title: "Közműárok ásás" },
@@ -117,6 +124,7 @@ const PORTFOLIO_ITEMS: PortfolioItem[] = [
   { src: "/images/ujgep.jpg", cat: "Gépek", title: "Teleszkópos rakodó" },
   { src: "/images/ketgep.jpg", cat: "Gépek", title: "" },
   { src: "/images/naplementi.jpg", cat: "Gépek", title: "Teherautók" },
+  { src: "/images/jogepek.jpg", cat: "Gépek", title: "Gép arzenál" },
 ];
 
 // --- ANIMÁCIÓS KOMPONENS ---
